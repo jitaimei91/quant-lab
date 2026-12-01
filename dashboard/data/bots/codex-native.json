@@ -1,31 +1,30 @@
 {
   "bot_id": "codex-native",
   "metrics": {
-    "total_return": -0.0706553292285711,
-    "annualized_return": -0.11471084093429018,
-    "sharpe": -0.8588227980194287,
-    "sharpe_ci_lo": -3.0115592653374135,
-    "sharpe_ci_hi": 0.47476104812663955,
-    "volatility": 0.14183543352839378,
+    "total_return": -0.07690753661890881,
+    "annualized_return": -0.12454049598277084,
+    "sharpe": -0.939233325284033,
+    "sharpe_ci_lo": -3.0195140460596277,
+    "sharpe_ci_hi": 0.48872301113969563,
+    "volatility": 0.14157428726367663,
     "max_drawdown": -0.1441869199110179,
-    "days": 141,
-    "alpha_t_stat_vs_spy": -0.6757976366668974,
-    "alpha_t_stat_vs_qqq": -0.6947689429994105,
+    "days": 142,
+    "alpha_t_stat_vs_spy": -0.5977477267372852,
+    "alpha_t_stat_vs_qqq": -0.5734453755249507,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.0004275109875499199,
-      "beta_mkt": -0.021322903216094015,
-      "beta_size": -0.07046083562615961,
-      "beta_value": -0.12293028171570981,
-      "r_squared": 0.02253075608125854
+      "alpha_per_day": -0.00035932268246417325,
+      "beta_mkt": -0.2403386224106209,
+      "beta_size": 0.10569894276293647,
+      "beta_value": -0.12606204479430658,
+      "r_squared": 0.02286938534505245
     }
   },
   "current_weights": {
-    "XLP": 0.19231985640613147,
-    "XLE": 0.14125148556546485,
-    "XLF": 0.18734935401826133,
-    "XLV": 0.1832856553961676,
-    "VNQ": 0.21576389774062188
+    "XLP": 0.2625457895937798,
+    "XLE": 0.20413545134819333,
+    "XLF": 0.26088112597151947,
+    "XLY": 0.19273400593728351
   },
   "nav_series": [
     {
@@ -591,6 +590,10 @@
     {
       "date": "2026-11-27",
       "nav": 92868.3967228478
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 92243.62047504575
     }
   ],
   "daily_returns": [
@@ -1153,69 +1156,13 @@
     {
       "date": "2026-11-27",
       "ret": 0.006513344494135653
+    },
+    {
+      "date": "2026-11-30",
+      "ret": -0.006727544243781858
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "codex-native",
-      "symbol": "EFA",
-      "side": "SELL",
-      "shares": 188.58201022880147,
-      "price": 102.56161220086717,
-      "slippage_bps": 7.637099497992645,
-      "timestamp": "2026-11-16",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-native",
-      "symbol": "SPY",
-      "side": "SELL",
-      "shares": 23.53330397871932,
-      "price": 739.5396141837821,
-      "slippage_bps": 5.5462938911923985,
-      "timestamp": "2026-11-16",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-native",
-      "symbol": "VNQ",
-      "side": "BUY",
-      "shares": 242.9112522048459,
-      "price": 96.32617681845689,
-      "slippage_bps": 9.99412430305779,
-      "timestamp": "2026-11-16",
-      "reason": "rebalance to target weight 0.2477"
-    },
-    {
-      "bot_id": "codex-native",
-      "symbol": "XLF",
-      "side": "BUY",
-      "shares": 74.36413580550412,
-      "price": 58.222352488367,
-      "slippage_bps": 7.279508932462901,
-      "timestamp": "2026-11-16",
-      "reason": "rebalance to target weight 0.2391"
-    },
-    {
-      "bot_id": "codex-native",
-      "symbol": "XLP",
-      "side": "BUY",
-      "shares": 43.39329330509008,
-      "price": 92.67013719118103,
-      "slippage_bps": 7.5743756172458765,
-      "timestamp": "2026-11-16",
-      "reason": "rebalance to target weight 0.2112"
-    },
-    {
-      "bot_id": "codex-native",
-      "symbol": "XLV",
-      "side": "BUY",
-      "shares": 22.6434041475873,
-      "price": 188.01747976865758,
-      "slippage_bps": 7.317164268269092,
-      "timestamp": "2026-11-16",
-      "reason": "rebalance to target weight 0.2220"
-    },
     {
       "bot_id": "codex-native",
       "symbol": "VNQ",
@@ -1455,6 +1402,66 @@
       "slippage_bps": 7.127520887004623,
       "timestamp": "2026-11-27",
       "reason": "rebalance to target weight 0.1833"
+    },
+    {
+      "bot_id": "codex-native",
+      "symbol": "VNQ",
+      "side": "SELL",
+      "shares": 208.20498439960377,
+      "price": 95.0537283290037,
+      "slippage_bps": 10.118044701136256,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "codex-native",
+      "symbol": "XLE",
+      "side": "BUY",
+      "shares": 89.92933262970982,
+      "price": 62.26409496460279,
+      "slippage_bps": 7.086747514396997,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.2040"
+    },
+    {
+      "bot_id": "codex-native",
+      "symbol": "XLF",
+      "side": "BUY",
+      "shares": 118.76311668190215,
+      "price": 56.9107246800798,
+      "slippage_bps": 7.161200801817705,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.2608"
+    },
+    {
+      "bot_id": "codex-native",
+      "symbol": "XLP",
+      "side": "BUY",
+      "shares": 72.81024694286849,
+      "price": 91.27688534238055,
+      "slippage_bps": 7.33321550041244,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.2624"
+    },
+    {
+      "bot_id": "codex-native",
+      "symbol": "XLV",
+      "side": "SELL",
+      "shares": 92.40741173150653,
+      "price": 183.16903977803506,
+      "slippage_bps": 7.144750220531538,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "codex-native",
+      "symbol": "XLY",
+      "side": "BUY",
+      "shares": 147.79684396875837,
+      "price": 120.38663233439928,
+      "slippage_bps": 8.03320460025611,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.1928"
     }
   ]
 }

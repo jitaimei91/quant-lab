@@ -1,30 +1,30 @@
 {
   "bot_id": "cross-asset-trend",
   "metrics": {
-    "total_return": -0.07421788904244364,
-    "annualized_return": -0.12267314800491547,
-    "sharpe": -0.9782622322189952,
-    "sharpe_ci_lo": -2.5398492875430545,
-    "sharpe_ci_hi": 1.8175014022574751,
-    "volatility": 0.1337490903267191,
+    "total_return": -0.06817123641721268,
+    "annualized_return": -0.11146237681723326,
+    "sharpe": -0.884344719230014,
+    "sharpe_ci_lo": -2.536937587263696,
+    "sharpe_ci_hi": 1.6532618428144776,
+    "volatility": 0.13360240515773605,
     "max_drawdown": -0.12965890620105466,
-    "days": 140,
-    "alpha_t_stat_vs_spy": -0.76214660580713,
-    "alpha_t_stat_vs_qqq": -0.7674233766407749,
+    "days": 141,
+    "alpha_t_stat_vs_spy": -0.7026241481855996,
+    "alpha_t_stat_vs_qqq": -0.706997594159447,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.000623746477930646,
-      "beta_mkt": 0.1709662643586595,
-      "beta_size": -0.21311879622730653,
-      "beta_value": 0.1088988145479591,
-      "r_squared": 0.021265473725077366
+      "alpha_per_day": -0.0004640128238576356,
+      "beta_mkt": 0.01982857003406188,
+      "beta_size": 0.022850813678123624,
+      "beta_value": -0.04839043809122266,
+      "r_squared": 0.004877005640636645
     }
   },
   "current_weights": {
-    "EEM": 0.1854945639420003,
-    "EFA": 0.3397215716322924,
-    "SPY": 0.29070376725398456,
-    "USO": 0.1347539990516689
+    "EEM": 0.1801993158389759,
+    "EFA": 0.3372149308952131,
+    "SPY": 0.2906415190837001,
+    "USO": 0.13358804667178062
   },
   "nav_series": [
     {
@@ -586,6 +586,10 @@
     {
       "date": "2026-11-27",
       "nav": 92518.55653422934
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 93122.83216899144
     }
   ],
   "daily_returns": [
@@ -1144,19 +1148,13 @@
     {
       "date": "2026-11-27",
       "ret": 0.012679459046637254
+    },
+    {
+      "date": "2026-11-30",
+      "ret": 0.006531399293270734
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "cross-asset-trend",
-      "symbol": "GLD",
-      "side": "BUY",
-      "shares": 2.3708470247913223,
-      "price": 368.8211220241346,
-      "slippage_bps": 6.813215805022185,
-      "timestamp": "2026-10-29",
-      "reason": "rebalance to target weight 0.1318"
-    },
     {
       "bot_id": "cross-asset-trend",
       "symbol": "EEM",
@@ -1446,6 +1444,16 @@
       "slippage_bps": 8.654034199597943,
       "timestamp": "2026-11-23",
       "reason": "rebalance to target weight 0.1322"
+    },
+    {
+      "bot_id": "cross-asset-trend",
+      "symbol": "EEM",
+      "side": "SELL",
+      "shares": 14.580867257766837,
+      "price": 59.71620498428979,
+      "slippage_bps": 7.328202555794759,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.1802"
     }
   ]
 }

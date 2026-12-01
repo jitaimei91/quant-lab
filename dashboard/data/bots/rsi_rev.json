@@ -1,27 +1,27 @@
 {
   "bot_id": "rsi_rev",
   "metrics": {
-    "total_return": -0.10865046588722149,
-    "annualized_return": -0.1828930718895464,
-    "sharpe": -2.0021658781939204,
-    "sharpe_ci_lo": -5.204611786701425,
-    "sharpe_ci_hi": 0.4376744423210919,
-    "volatility": 0.10084298658892193,
+    "total_return": -0.1151230437560854,
+    "annualized_return": -0.19228093892728815,
+    "sharpe": -2.116458762366387,
+    "sharpe_ci_lo": -5.1733100107930206,
+    "sharpe_ci_hi": 0.454938478704141,
+    "volatility": 0.10085267488646348,
     "max_drawdown": -0.1253568748592575,
-    "days": 141,
-    "alpha_t_stat_vs_spy": -1.5658571811999686,
-    "alpha_t_stat_vs_qqq": -1.539281644818088,
+    "days": 142,
+    "alpha_t_stat_vs_spy": -1.5315832703891077,
+    "alpha_t_stat_vs_qqq": -1.5558012324644892,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.0008669084558678963,
-      "beta_mkt": 0.10318833193072777,
-      "beta_size": -0.09024622362554288,
-      "beta_value": 0.026288282149734974,
-      "r_squared": 0.012951946095220657
+      "alpha_per_day": -0.0008468625167909012,
+      "beta_mkt": 0.005405191034412566,
+      "beta_size": -0.06073565164158774,
+      "beta_value": 0.03629942849660653,
+      "r_squared": 0.005278548394810567
     }
   },
   "current_weights": {
-    "GLD": 0.9018154415199187
+    "HYG": 0.9004805673667665
   },
   "nav_series": [
     {
@@ -587,6 +587,10 @@
     {
       "date": "2026-11-27",
       "nav": 89134.95341127785
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 88487.69562439146
     }
   ],
   "daily_returns": [
@@ -1149,29 +1153,13 @@
     {
       "date": "2026-11-27",
       "ret": 0.019100829231748273
+    },
+    {
+      "date": "2026-11-30",
+      "ret": -0.00726154849601901
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "rsi_rev",
-      "symbol": "VTV",
-      "side": "BUY",
-      "shares": 122.54928823782032,
-      "price": 216.89990950237834,
-      "slippage_bps": 9.225314118666967,
-      "timestamp": "2026-10-01",
-      "reason": "rebalance to target weight 0.3000"
-    },
-    {
-      "bot_id": "rsi_rev",
-      "symbol": "HYG",
-      "side": "BUY",
-      "shares": 519.0394849847879,
-      "price": 76.96082652171155,
-      "slippage_bps": 6.6080948098050545,
-      "timestamp": "2026-10-02",
-      "reason": "rebalance to target weight 0.4500"
-    },
     {
       "bot_id": "rsi_rev",
       "symbol": "IWM",
@@ -1450,6 +1438,26 @@
       "price": 327.6681992827548,
       "slippage_bps": 6.66321782225649,
       "timestamp": "2026-11-25",
+      "reason": "rebalance to target weight 0.9000"
+    },
+    {
+      "bot_id": "rsi_rev",
+      "symbol": "GLD",
+      "side": "SELL",
+      "shares": 240.38061851858785,
+      "price": 331.92882615539503,
+      "slippage_bps": 6.65867063535986,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "rsi_rev",
+      "symbol": "HYG",
+      "side": "BUY",
+      "shares": 1039.9562451645083,
+      "price": 76.67119428186795,
+      "slippage_bps": 6.681223368684925,
+      "timestamp": "2026-11-30",
       "reason": "rebalance to target weight 0.9000"
     }
   ]

@@ -1,27 +1,28 @@
 {
   "bot_id": "credit-carry",
   "metrics": {
-    "total_return": -0.047599418501667934,
-    "annualized_return": -0.083678864141288,
-    "sharpe": -1.920567585340781,
-    "sharpe_ci_lo": -4.382211840249585,
-    "sharpe_ci_hi": 0.34955074331441377,
-    "volatility": 0.045493447314476555,
+    "total_return": -0.04922314966682306,
+    "annualized_return": -0.08591703893015357,
+    "sharpe": -1.9798462595450006,
+    "sharpe_ci_lo": -4.001735533157833,
+    "sharpe_ci_hi": 0.36026620844616025,
+    "volatility": 0.04536611562839997,
     "max_drawdown": -0.05286216160786357,
-    "days": 140,
-    "alpha_t_stat_vs_spy": -1.5305676324987092,
-    "alpha_t_stat_vs_qqq": -1.5559820052899764,
+    "days": 141,
+    "alpha_t_stat_vs_spy": -1.4569586647733423,
+    "alpha_t_stat_vs_qqq": -1.4265574620843797,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.00039524780926603254,
-      "beta_mkt": 0.07899672570418036,
-      "beta_size": -0.07696460277106493,
-      "beta_value": 0.03248762184479843,
-      "r_squared": 0.03337677671185402
+      "alpha_per_day": -0.0003579691743931691,
+      "beta_mkt": 0.0033631002550720845,
+      "beta_size": -0.014862243895235402,
+      "beta_value": 0.0053215642559500615,
+      "r_squared": 0.0009872966689384866
     }
   },
   "current_weights": {
-    "IEF": 0.9499721777779822
+    "HYG": 0.4753456411390253,
+    "LQD": 0.4753412095120975
   },
   "nav_series": [
     {
@@ -583,6 +584,10 @@
     {
       "date": "2026-11-27",
       "nav": 95179.83935554346
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 95017.56890500161
     }
   ],
   "daily_returns": [
@@ -1141,6 +1146,10 @@
     {
       "date": "2026-11-27",
       "ret": -0.004128456407050507
+    },
+    {
+      "date": "2026-11-30",
+      "ret": -0.0017048825848055005
     }
   ],
   "recent_trades": [
@@ -1213,6 +1222,36 @@
       "slippage_bps": 8.041679398914471,
       "timestamp": "2026-11-23",
       "reason": "rebalance to target weight 0.9500"
+    },
+    {
+      "bot_id": "credit-carry",
+      "symbol": "HYG",
+      "side": "BUY",
+      "shares": 589.4829756141497,
+      "price": 76.67119428186795,
+      "slippage_bps": 6.681223368684925,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.4750"
+    },
+    {
+      "bot_id": "credit-carry",
+      "symbol": "IEF",
+      "side": "SELL",
+      "shares": 986.4520582658606,
+      "price": 91.55711342007359,
+      "slippage_bps": 7.954145534109827,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "credit-carry",
+      "symbol": "LQD",
+      "side": "BUY",
+      "shares": 434.41151868726587,
+      "price": 104.04043586538299,
+      "slippage_bps": 6.774516096268984,
+      "timestamp": "2026-11-30",
+      "reason": "rebalance to target weight 0.4750"
     }
   ]
 }
