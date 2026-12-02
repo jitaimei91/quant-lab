@@ -1,29 +1,29 @@
 {
   "bot_id": "risk-parity",
   "metrics": {
-    "total_return": -0.07374972240303401,
-    "annualized_return": -0.12388730725250763,
-    "sharpe": -1.2413694703429454,
-    "sharpe_ci_lo": -2.6653806731148877,
-    "sharpe_ci_hi": 0.7860030437140433,
-    "volatility": 0.10651611209910675,
+    "total_return": -0.07989346011519749,
+    "annualized_return": -0.1334048062457841,
+    "sharpe": -1.3447102633162775,
+    "sharpe_ci_lo": -2.620593235501921,
+    "sharpe_ci_hi": 0.7099752123134625,
+    "volatility": 0.1064486900195082,
     "max_drawdown": -0.09528175397055386,
-    "days": 141,
-    "alpha_t_stat_vs_spy": -0.9377813807398429,
-    "alpha_t_stat_vs_qqq": -0.9293920355047743,
+    "days": 142,
+    "alpha_t_stat_vs_spy": -1.0402804379353805,
+    "alpha_t_stat_vs_qqq": -1.0222125458160765,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.0005484565017653299,
-      "beta_mkt": 0.04690497463992654,
-      "beta_size": -0.05960233344630383,
-      "beta_value": 0.018237967088119904,
-      "r_squared": 0.002961563059633354
+      "alpha_per_day": -0.0005850729412067088,
+      "beta_mkt": -0.012775236625177221,
+      "beta_size": 0.10096496970922697,
+      "beta_value": -0.02868915433016211,
+      "r_squared": 0.00937425680923043
     }
   },
   "current_weights": {
-    "GLD": 0.21172263122214904,
-    "SPY": 0.26697485739442056,
-    "TLT": 0.47128758060426
+    "GLD": 0.21426572156535964,
+    "SPY": 0.2710823536258717,
+    "TLT": 0.45807262536911136
   },
   "nav_series": [
     {
@@ -589,6 +589,10 @@
     {
       "date": "2026-11-30",
       "nav": 92513.91573460112
+    },
+    {
+      "date": "2026-12-02",
+      "nav": 91900.27895980503
     }
   ],
   "daily_returns": [
@@ -1151,19 +1155,13 @@
     {
       "date": "2026-11-30",
       "ret": 0.001668215407853335
+    },
+    {
+      "date": "2026-12-02",
+      "ret": -0.006632913220930514
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "risk-parity",
-      "symbol": "SPY",
-      "side": "BUY",
-      "shares": 1.4571988577569488,
-      "price": 764.383947786926,
-      "slippage_bps": 5.549057569466262,
-      "timestamp": "2026-10-22",
-      "reason": "rebalance to target weight 0.3903"
-    },
     {
       "bot_id": "risk-parity",
       "symbol": "TLT",
@@ -1453,6 +1451,16 @@
       "slippage_bps": 6.65867063535986,
       "timestamp": "2026-11-30",
       "reason": "rebalance to target weight 0.2117"
+    },
+    {
+      "bot_id": "risk-parity",
+      "symbol": "TLT",
+      "side": "SELL",
+      "shares": 7.182705740775001,
+      "price": 79.715963724975,
+      "slippage_bps": 6.786969963711185,
+      "timestamp": "2026-12-02",
+      "reason": "rebalance to target weight 0.4581"
     }
   ]
 }
