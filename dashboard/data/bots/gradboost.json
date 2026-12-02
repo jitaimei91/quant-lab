@@ -1,23 +1,23 @@
 {
   "bot_id": "gradboost",
   "metrics": {
-    "total_return": 0.0024940202659460287,
-    "annualized_return": 0.01914837950413717,
-    "sharpe": 0.11116206669738035,
+    "total_return": 0.0023312975623606125,
+    "annualized_return": 0.018852332205518074,
+    "sharpe": 0.1094686544391878,
     "sharpe_ci_lo": -1.413319643300989,
     "sharpe_ci_hi": 1.7363234694697267,
-    "volatility": 0.17063437998276468,
+    "volatility": 0.17061981388895886,
     "max_drawdown": -0.11459526655375546,
     "days": 143,
-    "alpha_t_stat_vs_spy": 0.23108082659291818,
-    "alpha_t_stat_vs_qqq": 0.21408669130464025,
+    "alpha_t_stat_vs_spy": 0.2298566082552597,
+    "alpha_t_stat_vs_qqq": 0.21285742073457464,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": 0.000275881542084131,
-      "beta_mkt": -0.16141902479708958,
-      "beta_size": -0.19650791528188902,
-      "beta_value": -0.02483762980472437,
-      "r_squared": 0.04116276467384061
+      "alpha_per_day": 0.0002749439557865528,
+      "beta_mkt": -0.16159978402735883,
+      "beta_size": -0.19650301158252348,
+      "beta_value": -0.025024634494558023,
+      "r_squared": 0.04120419061443248
     }
   },
   "current_weights": {
@@ -594,7 +594,7 @@
     },
     {
       "date": "2026-12-02",
-      "nav": 100249.4020265946
+      "nav": 100233.12975623607
     }
   ],
   "daily_returns": [
@@ -1164,7 +1164,7 @@
     },
     {
       "date": "2026-12-02",
-      "ret": 0.008650367029555905
+      "ret": 0.00848664504081853
     }
   ],
   "recent_trades": [

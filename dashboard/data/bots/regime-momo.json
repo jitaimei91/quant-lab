@@ -1,27 +1,27 @@
 {
   "bot_id": "regime-momo",
   "metrics": {
-    "total_return": 0.046673846812063324,
-    "annualized_return": 0.184996548605318,
-    "sharpe": 0.4015178093426707,
+    "total_return": 0.04610073617708288,
+    "annualized_return": 0.1838338701552098,
+    "sharpe": 0.3992169310352439,
     "sharpe_ci_lo": -2.370308212327455,
     "sharpe_ci_hi": 3.3835925012111807,
-    "volatility": 0.4228879437326968,
+    "volatility": 0.4228646641890687,
     "max_drawdown": -0.31070679358947656,
     "days": 143,
-    "alpha_t_stat_vs_spy": 0.3964047907953229,
-    "alpha_t_stat_vs_qqq": 0.3846375300633227,
+    "alpha_t_stat_vs_spy": 0.3947439135874296,
+    "alpha_t_stat_vs_qqq": 0.3829658383468069,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": 0.0008729790382056624,
-      "beta_mkt": -0.5197376900937403,
-      "beta_size": 0.4448873813764166,
-      "beta_value": -0.08952538479596195,
-      "r_squared": 0.019945142309233166
+      "alpha_per_day": 0.0008698261291578013,
+      "beta_mkt": -0.5203877854501592,
+      "beta_size": 0.4449561678630317,
+      "beta_value": -0.09018411285779224,
+      "r_squared": 0.019950869139804595
     }
   },
   "current_weights": {
-    "VTV": 0.9512764727597143
+    "VTV": 0.9512497793728639
   },
   "nav_series": [
     {
@@ -594,7 +594,7 @@
     },
     {
       "date": "2026-12-02",
-      "nav": 104600.7373971513
+      "nav": 104543.46282665191
     }
   ],
   "daily_returns": [
@@ -1164,7 +1164,7 @@
     },
     {
       "date": "2026-12-02",
-      "ret": 0.010899712809510076
+      "ret": 0.01034619045096985
     }
   ],
   "recent_trades": [
