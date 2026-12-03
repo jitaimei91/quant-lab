@@ -1,31 +1,31 @@
 {
   "bot_id": "codex-r1000",
   "metrics": {
-    "total_return": 0.00658912983432236,
-    "annualized_return": 0.03160795142933748,
-    "sharpe": 0.1573190788696718,
-    "sharpe_ci_lo": -1.9194430265422129,
-    "sharpe_ci_hi": 2.566740016116017,
-    "volatility": 0.19781850068850143,
+    "total_return": -0.00793885086422641,
+    "annualized_return": 0.005483752086547833,
+    "sharpe": 0.027611209066489513,
+    "sharpe_ci_lo": -1.8744197610092335,
+    "sharpe_ci_hi": 2.399706730147508,
+    "volatility": 0.1980655895484219,
     "max_drawdown": -0.1394671792935057,
-    "days": 143,
-    "alpha_t_stat_vs_spy": 0.2856183238441824,
-    "alpha_t_stat_vs_qqq": 0.32126193120165464,
+    "days": 144,
+    "alpha_t_stat_vs_spy": 0.015366024534166198,
+    "alpha_t_stat_vs_qqq": 0.02797565939368987,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": 0.00027982605931100896,
-      "beta_mkt": -0.2417066227979296,
-      "beta_size": -0.027538919081875668,
-      "beta_value": 0.023200583647133455,
-      "r_squared": 0.031127060012272056
+      "alpha_per_day": -0.0001494156636898604,
+      "beta_mkt": 0.016051863159924025,
+      "beta_size": 0.18361625543829657,
+      "beta_value": 0.09538354174074111,
+      "r_squared": 0.018561409915293647
     }
   },
   "current_weights": {
-    "BDX": 0.22498329390684488,
-    "PAYC": 0.1462729641063184,
-    "DOCU": 0.1605067376962496,
-    "MTD": 0.21050390791351073,
-    "TMO": 0.17841721021248524
+    "BDX": 0.22744091816221088,
+    "PAYC": 0.1476033977794734,
+    "MTD": 0.22712671078495703,
+    "TMO": 0.1794452007060055,
+    "ROP": 0.1446796163298556
   },
   "nav_series": [
     {
@@ -599,6 +599,10 @@
     {
       "date": "2026-12-02",
       "nav": 100591.59350315218
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 99139.76704731652
     }
   ],
   "daily_returns": [
@@ -1169,39 +1173,13 @@
     {
       "date": "2026-12-02",
       "ret": 0.015648631072893826
+    },
+    {
+      "date": "2026-12-03",
+      "ret": -0.014432880574559825
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "A",
-      "side": "SELL",
-      "shares": 63.406827300381416,
-      "price": 178.25927476674218,
-      "slippage_bps": 10.128204000861054,
-      "timestamp": "2026-11-25",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "ADP",
-      "side": "BUY",
-      "shares": 71.13177317075684,
-      "price": 316.9983720158513,
-      "slippage_bps": 8.789176372671319,
-      "timestamp": "2026-11-25",
-      "reason": "rebalance to target weight 0.2220"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "BDX",
-      "side": "BUY",
-      "shares": 111.69020271483332,
-      "price": 221.4601395590134,
-      "slippage_bps": 9.950011769283233,
-      "timestamp": "2026-11-25",
-      "reason": "rebalance to target weight 0.2436"
-    },
     {
       "bot_id": "codex-r1000",
       "symbol": "DOCU",
@@ -1471,6 +1449,36 @@
       "slippage_bps": 7.6354391699264825,
       "timestamp": "2026-12-02",
       "reason": "rebalance to target weight 0.1784"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "DOCU",
+      "side": "SELL",
+      "shares": 200.79129184850817,
+      "price": 75.62688961105809,
+      "slippage_bps": 12.296831503427992,
+      "timestamp": "2026-12-03",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "MTD",
+      "side": "BUY",
+      "shares": 0.8835664695779267,
+      "price": 1697.1330184726153,
+      "slippage_bps": 10.841620364944244,
+      "timestamp": "2026-12-03",
+      "reason": "rebalance to target weight 0.2271"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "ROP",
+      "side": "BUY",
+      "shares": 29.569052252908783,
+      "price": 485.54784274990976,
+      "slippage_bps": 9.541653586173148,
+      "timestamp": "2026-12-03",
+      "reason": "rebalance to target weight 0.1448"
     }
   ]
 }
