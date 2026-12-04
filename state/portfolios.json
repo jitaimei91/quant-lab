@@ -228,7 +228,7 @@
   },
   {
     "bot_id": "stock-momo",
-    "cash": 6316.754145776218,
+    "cash": 6125.245218838469,
     "positions": {
       "OKTA": {
         "symbol": "OKTA",
@@ -259,11 +259,6 @@
         "symbol": "MTD",
         "shares": 1.5612241529314415,
         "avg_cost": 1714.5243876810944
-      },
-      "TECH": {
-        "symbol": "TECH",
-        "shares": 37.18018389469584,
-        "avg_cost": 72.77999877929688
       },
       "ROP": {
         "symbol": "ROP",
@@ -364,6 +359,11 @@
         "symbol": "AMGN",
         "shares": 6.062494551988196,
         "avg_cost": 477.5199890136719
+      },
+      "MCK": {
+        "symbol": "MCK",
+        "shares": 2.7441061228713837,
+        "avg_cost": 1054.8599853515625
       }
     }
   },
