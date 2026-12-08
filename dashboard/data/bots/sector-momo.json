@@ -1,29 +1,29 @@
 {
   "bot_id": "sector-momo",
   "metrics": {
-    "total_return": 0.014360218282984727,
-    "annualized_return": 0.03341043655231779,
-    "sharpe": 0.2638410883753025,
-    "sharpe_ci_lo": -1.4692382629421883,
-    "sharpe_ci_hi": 1.840737881328725,
-    "volatility": 0.12456960116266273,
+    "total_return": 0.011399401376640972,
+    "annualized_return": 0.02791117620780792,
+    "sharpe": 0.22166286200617522,
+    "sharpe_ci_lo": -1.4451939415972501,
+    "sharpe_ci_hi": 1.8765577258799369,
+    "volatility": 0.12419880477238446,
     "max_drawdown": -0.0766079026690062,
-    "days": 144,
-    "alpha_t_stat_vs_spy": 0.004831015392490696,
-    "alpha_t_stat_vs_qqq": -0.0023455589483844094,
+    "days": 145,
+    "alpha_t_stat_vs_spy": 0.14587127483367954,
+    "alpha_t_stat_vs_qqq": 0.16334249005503246,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": 6.796554125087251e-05,
-      "beta_mkt": 0.09995231961052944,
-      "beta_size": 0.03071374997949839,
-      "beta_value": -0.0757978783816867,
-      "r_squared": 0.03215581763921993
+      "alpha_per_day": 0.00016689800195070052,
+      "beta_mkt": -0.0611497862673917,
+      "beta_size": 0.06875711065491312,
+      "beta_value": -0.08554202737542069,
+      "r_squared": 0.005846232004231178
     }
   },
   "current_weights": {
-    "XLV": 0.33587051169395743,
-    "XLP": 0.3567628674952414,
-    "XLE": 0.25757601587880635
+    "XLV": 0.3006791672686249,
+    "XLP": 0.3189651463879624,
+    "XLF": 0.3305155487054998
   },
   "nav_series": [
     {
@@ -601,6 +601,10 @@
     {
       "date": "2026-12-04",
       "nav": 101359.68415364024
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 101063.82528510955
     }
   ],
   "daily_returns": [
@@ -1175,49 +1179,13 @@
     {
       "date": "2026-12-04",
       "ret": 0.006565045056431185
+    },
+    {
+      "date": "2026-12-07",
+      "ret": -0.0029189008529488802
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "sector-momo",
-      "symbol": "XLF",
-      "side": "SELL",
-      "shares": 11.28704388412737,
-      "price": 57.45820256560663,
-      "slippage_bps": 7.269119024933396,
-      "timestamp": "2026-11-05",
-      "reason": "rebalance to target weight 0.3767"
-    },
-    {
-      "bot_id": "sector-momo",
-      "symbol": "XLV",
-      "side": "BUY",
-      "shares": 3.176669882014576,
-      "price": 185.04736522797091,
-      "slippage_bps": 7.428563254617618,
-      "timestamp": "2026-11-05",
-      "reason": "rebalance to target weight 0.3198"
-    },
-    {
-      "bot_id": "sector-momo",
-      "symbol": "XLE",
-      "side": "SELL",
-      "shares": 416.43833006068525,
-      "price": 61.89610913470266,
-      "slippage_bps": 7.085807713821478,
-      "timestamp": "2026-11-09",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "sector-momo",
-      "symbol": "XLF",
-      "side": "SELL",
-      "shares": 52.205588108003575,
-      "price": 57.9481670141373,
-      "slippage_bps": 7.214116764724869,
-      "timestamp": "2026-11-09",
-      "reason": "rebalance to target weight 0.3464"
-    },
     {
       "bot_id": "sector-momo",
       "symbol": "XLP",
@@ -1477,6 +1445,46 @@
       "slippage_bps": 7.090519921634231,
       "timestamp": "2026-12-04",
       "reason": "rebalance to target weight 0.3357"
+    },
+    {
+      "bot_id": "sector-momo",
+      "symbol": "XLE",
+      "side": "SELL",
+      "shares": 415.0027607431764,
+      "price": 62.44530771976465,
+      "slippage_bps": 7.152177548675603,
+      "timestamp": "2026-12-07",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "sector-momo",
+      "symbol": "XLF",
+      "side": "BUY",
+      "shares": 593.8340563268399,
+      "price": 56.29020561064285,
+      "slippage_bps": 7.147664114283366,
+      "timestamp": "2026-12-07",
+      "reason": "rebalance to target weight 0.3306"
+    },
+    {
+      "bot_id": "sector-momo",
+      "symbol": "XLP",
+      "side": "SELL",
+      "shares": 41.74320145054346,
+      "price": 92.38228126004417,
+      "slippage_bps": 7.324574411390275,
+      "timestamp": "2026-12-07",
+      "reason": "rebalance to target weight 0.3188"
+    },
+    {
+      "bot_id": "sector-momo",
+      "symbol": "XLV",
+      "side": "SELL",
+      "shares": 19.685955214301103,
+      "price": 185.20863153397147,
+      "slippage_bps": 7.087774172589569,
+      "timestamp": "2026-12-07",
+      "reason": "rebalance to target weight 0.3006"
     }
   ]
 }
