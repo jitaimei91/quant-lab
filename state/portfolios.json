@@ -34,8 +34,14 @@
   },
   {
     "bot_id": "meanrev",
-    "cash": 108683.38023778841,
-    "positions": {}
+    "cash": 0.0,
+    "positions": {
+      "USO": {
+        "symbol": "USO",
+        "shares": 791.3181395448782,
+        "avg_cost": 137.22000122070312
+      }
+    }
   },
   {
     "bot_id": "breakout",
@@ -60,68 +66,73 @@
   },
   {
     "bot_id": "codex-r1000",
-    "cash": 8322.916743006683,
+    "cash": 8043.914810718941,
     "positions": {
       "PAYC": {
         "symbol": "PAYC",
-        "shares": 60.98808294298479,
+        "shares": 55.121549337329846,
         "avg_cost": 248.34601131702954
       },
       "MTD": {
         "symbol": "MTD",
-        "shares": 13.800808181741681,
+        "shares": 12.41324587371958,
         "avg_cost": 1713.4393772644826
       },
       "TMO": {
         "symbol": "TMO",
-        "shares": 26.951003087157332,
+        "shares": 23.877472715065164,
         "avg_cost": 706.2743264972014
-      },
-      "SAIC": {
-        "symbol": "SAIC",
-        "shares": 80.27701630948273,
-        "avg_cost": 167.01411308263224
       },
       "ROP": {
         "symbol": "ROP",
-        "shares": 43.61353582300496,
+        "shares": 39.58142462473514,
         "avg_cost": 486.5299987792969
+      },
+      "BDX": {
+        "symbol": "BDX",
+        "shares": 100.61307732302791,
+        "avg_cost": 211.50999450683594
       }
     }
   },
   {
     "bot_id": "codex-native",
-    "cash": 7278.46932442903,
+    "cash": 7284.628274221244,
     "positions": {
       "XLP": {
         "symbol": "XLP",
-        "shares": 264.2295800020558,
+        "shares": 223.8420918350533,
         "avg_cost": 91.72643515879363
       },
       "XLV": {
         "symbol": "XLV",
-        "shares": 113.30772938444801,
+        "shares": 94.90523678084114,
         "avg_cost": 185.3320472302284
       },
       "XLE": {
         "symbol": "XLE",
-        "shares": 270.8973098788114,
+        "shares": 229.76637990137792,
         "avg_cost": 62.55886894273631
       },
       "XLF": {
         "symbol": "XLF",
-        "shares": 387.6615705875121,
+        "shares": 325.2592487075037,
         "avg_cost": 56.369998931884766
+      },
+      "XLY": {
+        "symbol": "XLY",
+        "shares": 112.57180789201388,
+        "avg_cost": 116.70999908447266
       }
     }
   },
   {
     "bot_id": "risk-parity",
-    "cash": 4797.078410442076,
+    "cash": 5316.5223888395685,
     "positions": {
       "GLD": {
         "symbol": "GLD",
-        "shares": 57.27009360528467,
+        "shares": 55.79639034470486,
         "avg_cost": 396.77742649686684
       },
       "SPY": {
@@ -159,22 +170,22 @@
   },
   {
     "bot_id": "sector-momo",
-    "cash": 5022.6661907231355,
+    "cash": 4865.308680909588,
     "positions": {
       "XLV": {
         "symbol": "XLV",
-        "shares": 183.80117886261397,
+        "shares": 180.7437846374747,
         "avg_cost": 174.84230549887988
-      },
-      "XLP": {
-        "symbol": "XLP",
-        "shares": 390.78178840350023,
-        "avg_cost": 92.48317777413087
       },
       "XLE": {
         "symbol": "XLE",
         "shares": 413.27070774970986,
         "avg_cost": 62.65999984741211
+      },
+      "XLF": {
+        "symbol": "XLF",
+        "shares": 647.3362836176918,
+        "avg_cost": 56.20000076293945
       }
     }
   },
@@ -217,7 +228,7 @@
   },
   {
     "bot_id": "stock-momo",
-    "cash": 7000.829061675448,
+    "cash": 4327.44770624706,
     "positions": {
       "OKTA": {
         "symbol": "OKTA",
@@ -258,11 +269,6 @@
         "symbol": "BDX",
         "shares": 12.490655442245533,
         "avg_cost": 215.2661860469727
-      },
-      "NWL": {
-        "symbol": "NWL",
-        "shares": 450.8680259268326,
-        "avg_cost": 5.796936428749707
       },
       "LH": {
         "symbol": "LH",
@@ -319,11 +325,6 @@
         "shares": 7.593127221803079,
         "avg_cost": 384.010009765625
       },
-      "ADP": {
-        "symbol": "ADP",
-        "shares": 8.945685895356055,
-        "avg_cost": 320.55999755859375
-      },
       "RBLX": {
         "symbol": "RBLX",
         "shares": 44.45642111747109,
@@ -339,15 +340,30 @@
         "shares": 6.257639539024277,
         "avg_cost": 481.1199951171875
       },
-      "BAH": {
-        "symbol": "BAH",
-        "shares": 27.55829614328021,
-        "avg_cost": 109.19999694824219
+      "CDW": {
+        "symbol": "CDW",
+        "shares": 15.470011900937124,
+        "avg_cost": 183.6699981689453
       },
-      "DBX": {
-        "symbol": "DBX",
-        "shares": 76.6714506602747,
-        "avg_cost": 39.25
+      "GILD": {
+        "symbol": "GILD",
+        "shares": 16.566662800033814,
+        "avg_cost": 171.57000732421875
+      },
+      "MHK": {
+        "symbol": "MHK",
+        "shares": 19.37145091786572,
+        "avg_cost": 146.66000366210938
+      },
+      "PLTR": {
+        "symbol": "PLTR",
+        "shares": 15.087964627030457,
+        "avg_cost": 188.41000366210938
+      },
+      "ZBRA": {
+        "symbol": "ZBRA",
+        "shares": 8.77932240584959,
+        "avg_cost": 323.6300048828125
       }
     }
   },
@@ -364,8 +380,14 @@
   },
   {
     "bot_id": "regime-meanrev",
-    "cash": 108683.38023778841,
-    "positions": {}
+    "cash": 0.0,
+    "positions": {
+      "USO": {
+        "symbol": "USO",
+        "shares": 791.3181395448782,
+        "avg_cost": 137.22000122070312
+      }
+    }
   },
   {
     "bot_id": "regime-breakout",

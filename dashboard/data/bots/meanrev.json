@@ -1,26 +1,28 @@
 {
   "bot_id": "meanrev",
   "metrics": {
-    "total_return": 0.0875627592023096,
-    "annualized_return": 0.19331248451075855,
-    "sharpe": 0.6950201895774412,
-    "sharpe_ci_lo": -2.221883194661369,
-    "sharpe_ci_hi": 2.7255960239621007,
-    "volatility": 0.25437394625570153,
+    "total_return": 0.0865750555429321,
+    "annualized_return": 0.1900262805593389,
+    "sharpe": 0.6865031494112283,
+    "sharpe_ci_lo": -2.515001521003343,
+    "sharpe_ci_hi": 2.7799625325634585,
+    "volatility": 0.25351006735085657,
     "max_drawdown": -0.17510215424094244,
-    "days": 147,
-    "alpha_t_stat_vs_spy": 0.4981893011968665,
-    "alpha_t_stat_vs_qqq": 0.4762379500737431,
+    "days": 148,
+    "alpha_t_stat_vs_spy": 0.510696717154904,
+    "alpha_t_stat_vs_qqq": 0.48832017969644564,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": 0.0006381581781448962,
-      "beta_mkt": 0.09238119769551013,
-      "beta_size": -0.0463484624592673,
-      "beta_value": 0.03532540286509314,
-      "r_squared": 0.0011191891483716132
+      "alpha_per_day": 0.0007313252543036785,
+      "beta_mkt": 0.0770596562363798,
+      "beta_size": -0.17869792797061473,
+      "beta_value": 0.0005593014237809559,
+      "r_squared": 0.005469974113808895
     }
   },
-  "current_weights": {},
+  "current_weights": {
+    "USO": 1.0
+  },
   "nav_series": [
     {
       "date": "2026-05-07",
@@ -609,6 +611,10 @@
     {
       "date": "2026-12-08",
       "nav": 108683.38023778841
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 108584.67607431272
     }
   ],
   "daily_returns": [
@@ -1195,19 +1201,13 @@
     {
       "date": "2026-12-08",
       "ret": 0.0
+    },
+    {
+      "date": "2026-12-09",
+      "ret": -0.0009081808392390478
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "meanrev",
-      "symbol": "USO",
-      "side": "BUY",
-      "shares": 787.2901892659493,
-      "price": 137.10188369046475,
-      "slippage_bps": 7.436765727354022,
-      "timestamp": "2026-05-26",
-      "reason": "rebalance to target weight 1.0000"
-    },
     {
       "bot_id": "meanrev",
       "symbol": "USO",
@@ -1497,6 +1497,16 @@
       "slippage_bps": 8.560587088902553,
       "timestamp": "2026-11-11",
       "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "meanrev",
+      "symbol": "USO",
+      "side": "BUY",
+      "shares": 791.3181395448782,
+      "price": 137.34473507747086,
+      "slippage_bps": 9.09006381417469,
+      "timestamp": "2026-12-09",
+      "reason": "rebalance to target weight 1.0000"
     }
   ]
 }
