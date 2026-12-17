@@ -1,27 +1,27 @@
 {
   "bot_id": "qqq-vol",
   "metrics": {
-    "total_return": -0.0704022475487176,
-    "annualized_return": -0.09872784087373021,
-    "sharpe": -0.5501180340124718,
-    "sharpe_ci_lo": -2.449162897295926,
-    "sharpe_ci_hi": 1.1044607816933527,
-    "volatility": 0.18891685282166798,
+    "total_return": -0.05137116118796159,
+    "annualized_return": -0.06696382493943742,
+    "sharpe": -0.36436106272123814,
+    "sharpe_ci_lo": -2.524324835281528,
+    "sharpe_ci_hi": 1.0293317192542297,
+    "volatility": 0.190200825912561,
     "max_drawdown": -0.15680674325905483,
-    "days": 152,
-    "alpha_t_stat_vs_spy": -0.39957369453029024,
-    "alpha_t_stat_vs_qqq": -0.38144643256560834,
+    "days": 153,
+    "alpha_t_stat_vs_spy": -0.2567488875534227,
+    "alpha_t_stat_vs_qqq": -0.23654770847656437,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.0005319433673758015,
-      "beta_mkt": -0.008679507693051649,
-      "beta_size": 0.07389792093812242,
-      "beta_value": 0.07929030839890147,
-      "r_squared": 0.007797575476969021
+      "alpha_per_day": -0.0004056120213178031,
+      "beta_mkt": -0.01568741138500798,
+      "beta_size": 0.08843587715533245,
+      "beta_value": 0.07753465148357529,
+      "r_squared": 0.008750692812170335
     }
   },
   "current_weights": {
-    "QQQ": 0.4601465554111649
+    "QQQ": 0.4417020165471796
   },
   "nav_series": [
     {
@@ -631,6 +631,10 @@
     {
       "date": "2026-12-16",
       "nav": 92919.33158207026
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 94821.61223976233
     }
   ],
   "daily_returns": [
@@ -1237,19 +1241,13 @@
     {
       "date": "2026-12-16",
       "ret": 0.0027362197354716677
+    },
+    {
+      "date": "2026-12-17",
+      "ret": 0.020472388525652363
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "qqq-vol",
-      "symbol": "QQQ",
-      "side": "BUY",
-      "shares": 1.529972404712232,
-      "price": 741.5189799598479,
-      "slippage_bps": 5.653817132825215,
-      "timestamp": "2026-09-24",
-      "reason": "rebalance to target weight 0.7478"
-    },
     {
       "bot_id": "qqq-vol",
       "symbol": "QQQ",
@@ -1539,6 +1537,16 @@
       "slippage_bps": 5.5239679566420685,
       "timestamp": "2026-12-16",
       "reason": "rebalance to target weight 0.4601"
+    },
+    {
+      "bot_id": "qqq-vol",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "shares": 4.161625825428528,
+      "price": 667.0214464670134,
+      "slippage_bps": 5.522530654255627,
+      "timestamp": "2026-12-17",
+      "reason": "rebalance to target weight 0.4417"
     }
   ]
 }

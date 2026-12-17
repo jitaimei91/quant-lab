@@ -1,26 +1,28 @@
 {
   "bot_id": "codex-native",
   "metrics": {
-    "total_return": -0.12265182707674238,
-    "annualized_return": -0.18813288672413453,
-    "sharpe": -1.4766087703603383,
-    "sharpe_ci_lo": -3.550634405074289,
-    "sharpe_ci_hi": 0.3144863749409134,
-    "volatility": 0.14108844984424684,
-    "max_drawdown": -0.17319659041009444,
-    "days": 152,
-    "alpha_t_stat_vs_spy": -1.1212794959264047,
-    "alpha_t_stat_vs_qqq": -1.121530793845915,
+    "total_return": -0.12292334216406786,
+    "annualized_return": -0.18743580796759984,
+    "sharpe": -1.4754078508983868,
+    "sharpe_ci_lo": -3.6038292211850624,
+    "sharpe_ci_hi": 0.2020306379461337,
+    "volatility": 0.14062207062270163,
+    "max_drawdown": -0.17345246328574862,
+    "days": 153,
+    "alpha_t_stat_vs_spy": -1.1242295116306484,
+    "alpha_t_stat_vs_qqq": -1.1248589419100166,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.0008443213246758938,
-      "beta_mkt": 0.07426908835016068,
-      "beta_size": -0.1149568995650602,
-      "beta_value": 0.09369775983554078,
-      "r_squared": 0.0072504709043719195
+      "alpha_per_day": -0.0008392970237557957,
+      "beta_mkt": 0.07399096679739682,
+      "beta_size": -0.11438019571539544,
+      "beta_value": 0.09362747205794347,
+      "r_squared": 0.007218148676027436
     }
   },
-  "current_weights": {},
+  "current_weights": {
+    "VNQ": 0.29978330222400756
+  },
   "nav_series": [
     {
       "date": "2026-05-07",
@@ -629,6 +631,10 @@
     {
       "date": "2026-12-16",
       "nav": 87672.44355043184
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 87645.31134465392
     }
   ],
   "daily_returns": [
@@ -1235,19 +1241,13 @@
     {
       "date": "2026-12-16",
       "ret": 0.0
+    },
+    {
+      "date": "2026-12-17",
+      "ret": -0.00030947244857282286
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "codex-native",
-      "symbol": "XLV",
-      "side": "BUY",
-      "shares": 149.61854520034922,
-      "price": 185.51144894458196,
-      "slippage_bps": 7.090519921634231,
-      "timestamp": "2026-12-04",
-      "reason": "rebalance to target weight 0.3000"
-    },
     {
       "bot_id": "codex-native",
       "symbol": "XLY",
@@ -1537,6 +1537,16 @@
       "slippage_bps": 7.093875550186535,
       "timestamp": "2026-12-15",
       "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "codex-native",
+      "symbol": "VNQ",
+      "side": "BUY",
+      "shares": 273.9505771672886,
+      "price": 96.0090441753964,
+      "slippage_bps": 10.326400740839471,
+      "timestamp": "2026-12-17",
+      "reason": "rebalance to target weight 0.3000"
     }
   ]
 }
