@@ -1,31 +1,31 @@
 {
   "bot_id": "codex-r1000",
   "metrics": {
-    "total_return": -0.04230167366268134,
-    "annualized_return": -0.049738272522161675,
-    "sharpe": -0.25333406853583273,
-    "sharpe_ci_lo": -2.256988025926179,
-    "sharpe_ci_hi": 2.232194611913451,
-    "volatility": 0.20136520146376224,
+    "total_return": -0.03955281875200489,
+    "annualized_return": -0.044947342885995,
+    "sharpe": -0.2290702551260634,
+    "sharpe_ci_lo": -2.2172583388314693,
+    "sharpe_ci_hi": 2.165451810858987,
+    "volatility": 0.20074455124406632,
     "max_drawdown": -0.1746508428524254,
-    "days": 154,
-    "alpha_t_stat_vs_spy": -0.31217983490941453,
-    "alpha_t_stat_vs_qqq": -0.3082254520346273,
+    "days": 155,
+    "alpha_t_stat_vs_spy": -0.13157518513125133,
+    "alpha_t_stat_vs_qqq": -0.12286794904707107,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.00020052589970748243,
-      "beta_mkt": -0.0013563478288069765,
-      "beta_size": 0.14904132600085973,
-      "beta_value": -0.18906358619547958,
-      "r_squared": 0.023037392098657516
+      "alpha_per_day": -0.00016612608223158404,
+      "beta_mkt": -0.007807871076788553,
+      "beta_size": -0.04632727786271727,
+      "beta_value": 0.056436451750371396,
+      "r_squared": 0.0025089976880847686
     }
   },
   "current_weights": {
-    "PAYC": 0.18417679415329946,
-    "REGN": 0.21832030551962872,
-    "RVTY": 0.16520738082337408,
-    "TMO": 0.1870146708536368,
-    "CACI": 0.16556359260338518
+    "PAYC": 0.1995918242342185,
+    "REGN": 0.21124864491145376,
+    "RVTY": 0.1650889239210109,
+    "TMO": 0.18888243332509555,
+    "CACI": 0.16061877027698654
   },
   "nav_series": [
     {
@@ -643,6 +643,10 @@
     {
       "date": "2026-12-18",
       "nav": 95705.78291206964
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 95980.48456299986
     }
   ],
   "daily_returns": [
@@ -1257,39 +1261,13 @@
     {
       "date": "2026-12-18",
       "ret": 0.0020740614022090043
+    },
+    {
+      "date": "2026-12-21",
+      "ret": 0.0028702722298672434
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "TMO",
-      "side": "SELL",
-      "shares": 23.877472715065164,
-      "price": 673.3569745784278,
-      "slippage_bps": 7.761475345684356,
-      "timestamp": "2026-12-10",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "ADP",
-      "side": "SELL",
-      "shares": 75.71497371483537,
-      "price": 311.02574966199586,
-      "slippage_bps": 8.809448818716637,
-      "timestamp": "2026-12-11",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "BDX",
-      "side": "BUY",
-      "shares": 89.60959219651555,
-      "price": 209.93637273529546,
-      "slippage_bps": 9.840128353623962,
-      "timestamp": "2026-12-11",
-      "reason": "rebalance to target weight 0.1942"
-    },
     {
       "bot_id": "codex-r1000",
       "symbol": "LH",
@@ -1559,6 +1537,36 @@
       "slippage_bps": 7.745557846800493,
       "timestamp": "2026-12-18",
       "reason": "rebalance to target weight 0.1869"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "CACI",
+      "side": "SELL",
+      "shares": 0.7396256080729916,
+      "price": 724.5933804915068,
+      "slippage_bps": 13.322358872313048,
+      "timestamp": "2026-12-21",
+      "reason": "rebalance to target weight 0.1606"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "PAYC",
+      "side": "BUY",
+      "shares": 6.717593318171971,
+      "price": 241.9858991876484,
+      "slippage_bps": 11.414193294357418,
+      "timestamp": "2026-12-21",
+      "reason": "rebalance to target weight 0.1996"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "REGN",
+      "side": "SELL",
+      "shares": 0.6000389989891358,
+      "price": 1028.999956036029,
+      "slippage_bps": 8.350934377160888,
+      "timestamp": "2026-12-21",
+      "reason": "rebalance to target weight 0.2112"
     }
   ]
 }

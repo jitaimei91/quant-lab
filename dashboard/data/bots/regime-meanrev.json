@@ -2,22 +2,22 @@
   "bot_id": "regime-meanrev",
   "metrics": {
     "total_return": 0.07854211303115255,
-    "annualized_return": 0.16764199438487326,
-    "sharpe": 0.6234297662310629,
-    "sharpe_ci_lo": -2.4803743032869416,
-    "sharpe_ci_hi": 2.6453555312572914,
-    "volatility": 0.24867916832854567,
+    "annualized_return": 0.1664678236880146,
+    "sharpe": 0.6214124879287554,
+    "sharpe_ci_lo": -2.326964949771068,
+    "sharpe_ci_hi": 2.677810119722424,
+    "volatility": 0.2478664084024063,
     "max_drawdown": -0.17510215424094244,
-    "days": 154,
-    "alpha_t_stat_vs_spy": 0.44814202663771463,
-    "alpha_t_stat_vs_qqq": 0.44751438029465923,
+    "days": 155,
+    "alpha_t_stat_vs_spy": 0.408214925670415,
+    "alpha_t_stat_vs_qqq": 0.42766018870796974,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": 0.000663100920950537,
-      "beta_mkt": -0.24191487140966395,
-      "beta_size": 0.39168739719037626,
-      "beta_value": -0.31394324977302973,
-      "r_squared": 0.028379040790874388
+      "alpha_per_day": 0.0005033026614152859,
+      "beta_mkt": 0.12552612271632693,
+      "beta_size": -0.005002256649549733,
+      "beta_value": 0.014668093375915802,
+      "r_squared": 0.003950655755164956
     }
   },
   "current_weights": {},
@@ -637,6 +637,10 @@
     {
       "date": "2026-12-18",
       "nav": 107781.92024431686
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 107781.92024431686
     }
   ],
   "daily_returns": [
@@ -1250,6 +1254,10 @@
     },
     {
       "date": "2026-12-18",
+      "ret": 0.0
+    },
+    {
+      "date": "2026-12-21",
       "ret": 0.0
     }
   ],
