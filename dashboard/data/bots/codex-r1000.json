@@ -1,31 +1,31 @@
 {
   "bot_id": "codex-r1000",
   "metrics": {
-    "total_return": -0.03707530441178053,
-    "annualized_return": -0.040648276251188165,
-    "sharpe": -0.20734325128097092,
-    "sharpe_ci_lo": -2.155454182066538,
-    "sharpe_ci_hi": 2.018411375484593,
-    "volatility": 0.20012271231327525,
+    "total_return": -0.038781105326232024,
+    "annualized_return": -0.0431355933738623,
+    "sharpe": -0.22101601752974562,
+    "sharpe_ci_lo": -2.156922318140986,
+    "sharpe_ci_hi": 2.2836954816945965,
+    "volatility": 0.1994865644773615,
     "max_drawdown": -0.1746508428524254,
-    "days": 156,
-    "alpha_t_stat_vs_spy": -0.16832027047299966,
-    "alpha_t_stat_vs_qqq": -0.2586418590236711,
+    "days": 157,
+    "alpha_t_stat_vs_spy": -0.14593779854274386,
+    "alpha_t_stat_vs_qqq": -0.10181066681090617,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": 2.7882502171556598e-05,
-      "beta_mkt": -0.1345386120803224,
-      "beta_size": 0.039720934474713844,
-      "beta_value": -0.18886561151651493,
-      "r_squared": 0.013071448333383917
+      "alpha_per_day": -0.00020681892422787457,
+      "beta_mkt": -0.10432805541938263,
+      "beta_size": 0.1927359383794257,
+      "beta_value": -0.04233990790217371,
+      "r_squared": 0.009397711912371043
     }
   },
   "current_weights": {
-    "PAYC": 0.18859106268799986,
-    "REGN": 0.21118182152705192,
-    "RVTY": 0.16325029256390106,
-    "CACI": 0.16509107763081798,
-    "PSX": 0.1939555075914862
+    "PAYC": 0.15811054304868566,
+    "REGN": 0.17522722161237217,
+    "CACI": 0.13885855838609643,
+    "ADP": 0.24178231476829543,
+    "NDAQ": 0.20632079385128527
   },
   "nav_series": [
     {
@@ -651,6 +651,10 @@
     {
       "date": "2026-12-22",
       "nav": 96228.07030381856
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 96057.60429430379
     }
   ],
   "daily_returns": [
@@ -1273,79 +1277,13 @@
     {
       "date": "2026-12-22",
       "ret": 0.002579542517897826
+    },
+    {
+      "date": "2026-12-23",
+      "ret": -0.0017714790390845891
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "BDX",
-      "side": "SELL",
-      "shares": 89.60959219651555,
-      "price": 206.50586555615607,
-      "slippage_bps": 9.875726916001668,
-      "timestamp": "2026-12-15",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "CACI",
-      "side": "BUY",
-      "shares": 15.553210560381505,
-      "price": 723.6617902859638,
-      "slippage_bps": 13.377468391882818,
-      "timestamp": "2026-12-15",
-      "reason": "rebalance to target weight 0.1181"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "LH",
-      "side": "BUY",
-      "shares": 3.923043099898381,
-      "price": 375.65404328532856,
-      "slippage_bps": 11.300596609684021,
-      "timestamp": "2026-12-15",
-      "reason": "rebalance to target weight 0.2576"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "MTD",
-      "side": "SELL",
-      "shares": 11.575496399453733,
-      "price": 1621.123786785229,
-      "slippage_bps": 11.06805702957951,
-      "timestamp": "2026-12-15",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "REGN",
-      "side": "BUY",
-      "shares": 14.684528125967429,
-      "price": 1028.2146125138972,
-      "slippage_bps": 8.26991660800621,
-      "timestamp": "2026-12-15",
-      "reason": "rebalance to target weight 0.1584"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "TMO",
-      "side": "SELL",
-      "shares": 22.577340700627165,
-      "price": 662.5955647651206,
-      "slippage_bps": 7.757696276722765,
-      "timestamp": "2026-12-15",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "ADP",
-      "side": "SELL",
-      "shares": 79.5170299120919,
-      "price": 304.6200171439577,
-      "slippage_bps": 8.85557058308787,
-      "timestamp": "2026-12-16",
-      "reason": "rebalance to target weight 0.0000"
-    },
     {
       "bot_id": "codex-r1000",
       "symbol": "CACI",
@@ -1574,6 +1512,76 @@
       "price": 717.4935276274313,
       "slippage_bps": 7.74960204717611,
       "timestamp": "2026-12-22",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "ADP",
+      "side": "BUY",
+      "shares": 74.32009573559593,
+      "price": 312.7755017644901,
+      "slippage_bps": 8.816056463683047,
+      "timestamp": "2026-12-23",
+      "reason": "rebalance to target weight 0.2418"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "CACI",
+      "side": "SELL",
+      "shares": 3.3119195698777015,
+      "price": 715.5462942074527,
+      "slippage_bps": 13.310618179306024,
+      "timestamp": "2026-12-23",
+      "reason": "rebalance to target weight 0.1388"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "NDAQ",
+      "side": "BUY",
+      "shares": 173.48285665312284,
+      "price": 114.35432936505947,
+      "slippage_bps": 10.00800975384109,
+      "timestamp": "2026-12-23",
+      "reason": "rebalance to target weight 0.2063"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "PAYC",
+      "side": "SELL",
+      "shares": 11.11377369761613,
+      "price": 244.17852880054076,
+      "slippage_bps": 11.514272502490844,
+      "timestamp": "2026-12-23",
+      "reason": "rebalance to target weight 0.1580"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "PSX",
+      "side": "SELL",
+      "shares": 74.26670009805234,
+      "price": 251.5493641275051,
+      "slippage_bps": 8.36631648898161,
+      "timestamp": "2026-12-23",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "REGN",
+      "side": "SELL",
+      "shares": 3.555152090720514,
+      "price": 1042.465316080389,
+      "slippage_bps": 8.383171052362222,
+      "timestamp": "2026-12-23",
+      "reason": "rebalance to target weight 0.1751"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "RVTY",
+      "side": "SELL",
+      "shares": 100.03986978333441,
+      "price": 157.6306487870094,
+      "slippage_bps": 12.630871300292885,
+      "timestamp": "2026-12-23",
       "reason": "rebalance to target weight 0.0000"
     }
   ]

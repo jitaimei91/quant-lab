@@ -1,30 +1,30 @@
 {
   "bot_id": "cross-asset-trend",
   "metrics": {
-    "total_return": -0.0771603530626006,
-    "annualized_return": -0.11429826459418391,
-    "sharpe": -0.8564238669972714,
-    "sharpe_ci_lo": -2.441103078517246,
-    "sharpe_ci_hi": 0.9371216545225376,
-    "volatility": 0.14168895359125788,
+    "total_return": -0.07719145238346226,
+    "annualized_return": -0.11365285178240225,
+    "sharpe": -0.8540557029980161,
+    "sharpe_ci_lo": -2.6226409381149267,
+    "sharpe_ci_hi": 1.0417757333149864,
+    "volatility": 0.14122932965537727,
     "max_drawdown": -0.13109041395556575,
-    "days": 155,
-    "alpha_t_stat_vs_spy": -0.6316670573343682,
-    "alpha_t_stat_vs_qqq": -0.6244990254027083,
+    "days": 156,
+    "alpha_t_stat_vs_spy": -0.9629223127471267,
+    "alpha_t_stat_vs_qqq": -1.047801259816459,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.0004430714016851431,
-      "beta_mkt": 0.12795320771689409,
-      "beta_size": -0.27944805836229125,
-      "beta_value": 0.132628170789192,
-      "r_squared": 0.03533874527605929
+      "alpha_per_day": -0.0005506807592575439,
+      "beta_mkt": 0.16803969694667645,
+      "beta_size": -0.01863669748419243,
+      "beta_value": -0.09080525561628237,
+      "r_squared": 0.056411939672373124
     }
   },
   "current_weights": {
-    "EEM": 0.1861057726385993,
-    "EFA": 0.3422274291376891,
-    "SPY": 0.27739072635169904,
-    "USO": 0.14697786011292324
+    "EEM": 0.18693278915448547,
+    "EFA": 0.3444837238161856,
+    "SPY": 0.27958516271345724,
+    "USO": 0.14825038281908337
   },
   "nav_series": [
     {
@@ -646,6 +646,10 @@
     {
       "date": "2026-12-22",
       "nav": 92224.49973557587
+    },
+    {
+      "date": "2026-12-23",
+      "nav": 92221.39180743461
     }
   ],
   "daily_returns": [
@@ -1264,19 +1268,13 @@
     {
       "date": "2026-12-22",
       "ret": 0.0028689486476263237
+    },
+    {
+      "date": "2026-12-23",
+      "ret": -3.36995933852835e-05
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "cross-asset-trend",
-      "symbol": "GLD",
-      "side": "BUY",
-      "shares": 3.6357433117346996,
-      "price": 375.74444631637357,
-      "slippage_bps": 6.776640885679274,
-      "timestamp": "2026-11-05",
-      "reason": "rebalance to target weight 0.1524"
-    },
     {
       "bot_id": "cross-asset-trend",
       "symbol": "SPY",
@@ -1566,6 +1564,16 @@
       "slippage_bps": 9.909537143050848,
       "timestamp": "2026-12-22",
       "reason": "rebalance to target weight 0.1470"
+    },
+    {
+      "bot_id": "cross-asset-trend",
+      "symbol": "USO",
+      "side": "BUY",
+      "shares": 4.390896053529525,
+      "price": 137.60791245830765,
+      "slippage_bps": 10.032096921504252,
+      "timestamp": "2026-12-23",
+      "reason": "rebalance to target weight 0.1483"
     }
   ]
 }
