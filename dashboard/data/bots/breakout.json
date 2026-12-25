@@ -9,15 +9,15 @@
     "volatility": 0.04677735795818809,
     "max_drawdown": -0.05389148552733342,
     "days": 158,
-    "alpha_t_stat_vs_spy": -1.4437490217039528,
-    "alpha_t_stat_vs_qqq": -1.4027501469633032,
+    "alpha_t_stat_vs_spy": -1.4437490284605128,
+    "alpha_t_stat_vs_qqq": -1.4027505903531596,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.000335145425735502,
-      "beta_mkt": -0.005689795692177182,
-      "beta_size": -0.008159908258314854,
-      "beta_value": -0.003171594845730168,
-      "r_squared": 0.0008411029043177143
+      "alpha_per_day": -0.0003351457386158465,
+      "beta_mkt": -0.005689482967500319,
+      "beta_size": -0.00816014426917101,
+      "beta_value": -0.0031712311520530954,
+      "r_squared": 0.0008410901590381048
     }
   },
   "current_weights": {},
