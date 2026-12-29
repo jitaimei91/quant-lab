@@ -1,49 +1,50 @@
 {
   "bot_id": "stock-momo",
   "metrics": {
-    "total_return": -0.19308700373764953,
-    "annualized_return": -0.25784042108093597,
-    "sharpe": -0.9602828103869339,
-    "sharpe_ci_lo": -3.023126771848687,
-    "sharpe_ci_hi": 0.48982313677319617,
-    "volatility": 0.310340490333672,
+    "total_return": -0.1937705400665305,
+    "annualized_return": -0.25744018355160614,
+    "sharpe": -0.9616338123823301,
+    "sharpe_ci_lo": -3.024392112084467,
+    "sharpe_ci_hi": 0.3832267860526885,
+    "volatility": 0.3093445021212675,
     "max_drawdown": -0.28911961974988815,
-    "days": 157,
-    "alpha_t_stat_vs_spy": -0.8478769575109325,
-    "alpha_t_stat_vs_qqq": -0.859913176133351,
+    "days": 158,
+    "alpha_t_stat_vs_spy": -0.8688747179489508,
+    "alpha_t_stat_vs_qqq": -0.8327522616895671,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -0.001303520382353029,
-      "beta_mkt": 0.2521310165440155,
-      "beta_size": -0.23236609175121453,
-      "beta_value": 0.06053211005137549,
-      "r_squared": 0.009949819972505658
+      "alpha_per_day": -0.0014948917012091109,
+      "beta_mkt": 0.4312815644124946,
+      "beta_size": -0.270257508402506,
+      "beta_value": 0.22730866283244885,
+      "r_squared": 0.017401479627514593
     }
   },
   "current_weights": {
-    "OKTA": 0.045018834006949074,
-    "PAYC": 0.03990101920146342,
-    "GTLB": 0.04078601437231712,
-    "COTY": 0.03761445329590173,
-    "REGN": 0.04376624296742449,
-    "ZS": 0.04451138556519843,
-    "DOCU": 0.03914233282246933,
-    "PANW": 0.04101313674996418,
-    "ACN": 0.04258068010934914,
-    "BAH": 0.042917473184485654,
-    "SHOP": 0.044250011570032353,
-    "NET": 0.041366387042321956,
-    "CACI": 0.03858199021263282,
-    "PLTR": 0.04074611241154206,
-    "CRWD": 0.039600278615951126,
-    "RBLX": 0.04202460688740633,
-    "CTSH": 0.04119176370669375,
-    "PSX": 0.04110356695576684,
-    "NDAQ": 0.04132158618895173,
-    "ANET": 0.04128661437954393,
-    "CME": 0.04128061699617486,
-    "HPQ": 0.04127685102399624,
-    "ICE": 0.04128025721898308
+    "OKTA": 0.03958555203601891,
+    "PAYC": 0.04045850929434848,
+    "GTLB": 0.04071278633855251,
+    "COTY": 0.038069335756211055,
+    "REGN": 0.04340642998188486,
+    "ZS": 0.03958606662386736,
+    "DOCU": 0.038894449956995,
+    "PANW": 0.0409790765413757,
+    "ACN": 0.0429301401830699,
+    "BAH": 0.04325446028518202,
+    "SHOP": 0.04307693503193311,
+    "NET": 0.041078106503987306,
+    "CACI": 0.03844832532019576,
+    "PLTR": 0.040518138838637946,
+    "RBLX": 0.042531728472686735,
+    "CTSH": 0.041512229238333906,
+    "PSX": 0.04132555014763642,
+    "NDAQ": 0.04114105247605142,
+    "CME": 0.041302782156763064,
+    "HPQ": 0.04101085191380338,
+    "ICE": 0.04135159782088676,
+    "BR": 0.03954569676214996,
+    "MCK": 0.03955597146189287,
+    "TMO": 0.0395594015504963
   },
   "nav_series": [
     {
@@ -673,6 +674,10 @@
     {
       "date": "2026-12-24",
       "nav": 80625.68319690235
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 80557.38514771836
     }
   ],
   "daily_returns": [
@@ -1299,79 +1304,13 @@
     {
       "date": "2026-12-24",
       "ret": 0.006518803853183819
+    },
+    {
+      "date": "2026-12-28",
+      "ret": -0.0008471004086525458
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "stock-momo",
-      "symbol": "SAIC",
-      "side": "BUY",
-      "shares": 20.562895472362293,
-      "price": 152.6839774512045,
-      "slippage_bps": 16.004657956629792,
-      "timestamp": "2026-12-18",
-      "reason": "rebalance to target weight 0.0396"
-    },
-    {
-      "bot_id": "stock-momo",
-      "symbol": "TYL",
-      "side": "BUY",
-      "shares": 7.690577121163719,
-      "price": 408.2430510960872,
-      "slippage_bps": 11.109702093532704,
-      "timestamp": "2026-12-18",
-      "reason": "rebalance to target weight 0.0396"
-    },
-    {
-      "bot_id": "stock-momo",
-      "symbol": "VLO",
-      "side": "SELL",
-      "shares": 8.845912972645888,
-      "price": 357.0640746992078,
-      "slippage_bps": 8.280464083396252,
-      "timestamp": "2026-12-18",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "stock-momo",
-      "symbol": "A",
-      "side": "BUY",
-      "shares": 17.656279399610458,
-      "price": 187.0534794240905,
-      "slippage_bps": 10.354212410734853,
-      "timestamp": "2026-12-21",
-      "reason": "rebalance to target weight 0.0413"
-    },
-    {
-      "bot_id": "stock-momo",
-      "symbol": "BDX",
-      "side": "SELL",
-      "shares": 14.83817716436327,
-      "price": 207.04187612726892,
-      "slippage_bps": 10.042165149871195,
-      "timestamp": "2026-12-21",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "stock-momo",
-      "symbol": "CDW",
-      "side": "SELL",
-      "shares": 16.85130226349649,
-      "price": 183.72000255707644,
-      "slippage_bps": 11.416850272753663,
-      "timestamp": "2026-12-21",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "stock-momo",
-      "symbol": "CTSH",
-      "side": "BUY",
-      "shares": 54.76771313267002,
-      "price": 60.30320249780379,
-      "slippage_bps": 10.49150358167758,
-      "timestamp": "2026-12-21",
-      "reason": "rebalance to target weight 0.0413"
-    },
     {
       "bot_id": "stock-momo",
       "symbol": "SAIC",
@@ -1601,6 +1540,76 @@
       "slippage_bps": 9.06294358085945,
       "timestamp": "2026-12-24",
       "reason": "rebalance to target weight 0.0413"
+    },
+    {
+      "bot_id": "stock-momo",
+      "symbol": "ANET",
+      "side": "SELL",
+      "shares": 14.19272442451543,
+      "price": 234.51294211367994,
+      "slippage_bps": 7.544434184856,
+      "timestamp": "2026-12-28",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "stock-momo",
+      "symbol": "BR",
+      "side": "BUY",
+      "shares": 16.13665259117864,
+      "price": 197.64296175722282,
+      "slippage_bps": 11.29387044602843,
+      "timestamp": "2026-12-28",
+      "reason": "rebalance to target weight 0.0396"
+    },
+    {
+      "bot_id": "stock-momo",
+      "symbol": "CRWD",
+      "side": "SELL",
+      "shares": 12.297024102859934,
+      "price": 259.1018620600775,
+      "slippage_bps": 6.870438138615038,
+      "timestamp": "2026-12-28",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "stock-momo",
+      "symbol": "MCK",
+      "side": "BUY",
+      "shares": 2.900797112378571,
+      "price": 1099.4549730342148,
+      "slippage_bps": 8.693427712469319,
+      "timestamp": "2026-12-28",
+      "reason": "rebalance to target weight 0.0396"
+    },
+    {
+      "bot_id": "stock-momo",
+      "symbol": "OKTA",
+      "side": "SELL",
+      "shares": 1.9424175836162172,
+      "price": 230.77063661416625,
+      "slippage_bps": 8.631623391921028,
+      "timestamp": "2026-12-28",
+      "reason": "rebalance to target weight 0.0396"
+    },
+    {
+      "bot_id": "stock-momo",
+      "symbol": "TMO",
+      "side": "BUY",
+      "shares": 4.381989614185738,
+      "price": 727.8191168329699,
+      "slippage_bps": 7.825601003368252,
+      "timestamp": "2026-12-28",
+      "reason": "rebalance to target weight 0.0396"
+    },
+    {
+      "bot_id": "stock-momo",
+      "symbol": "ZS",
+      "side": "SELL",
+      "shares": 1.3977667280121824,
+      "price": 289.602614704895,
+      "slippage_bps": 8.535152437852645,
+      "timestamp": "2026-12-28",
+      "reason": "rebalance to target weight 0.0396"
     }
   ]
 }
