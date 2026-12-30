@@ -1,26 +1,28 @@
 {
   "bot_id": "calendar",
   "metrics": {
-    "total_return": 0.04119182587218728,
-    "annualized_return": 0.0706695385704399,
-    "sharpe": 0.818523782031618,
-    "sharpe_ci_lo": -1.5307235650528712,
-    "sharpe_ci_hi": 4.316609501163224,
-    "volatility": 0.08343489040659009,
-    "max_drawdown": -0.050644192310098,
-    "days": 158,
-    "alpha_t_stat_vs_spy": 0.5613110362994446,
-    "alpha_t_stat_vs_qqq": 0.5428817846120696,
+    "total_return": 0.04064946571266059,
+    "annualized_return": 0.06931845135874637,
+    "sharpe": 0.8058982709071225,
+    "sharpe_ci_lo": -1.559272946218425,
+    "sharpe_ci_hi": 4.215986002040994,
+    "volatility": 0.08317476268376475,
+    "max_drawdown": -0.051138714793382826,
+    "days": 159,
+    "alpha_t_stat_vs_spy": 0.6542784109848914,
+    "alpha_t_stat_vs_qqq": 0.634828590658935,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": 0.00020144948094975038,
-      "beta_mkt": 0.06976389633583767,
-      "beta_size": -0.012034948115246146,
-      "beta_value": 0.03649187320138973,
-      "r_squared": 0.006861004983690577
+      "alpha_per_day": 0.00022596352605947902,
+      "beta_mkt": 0.0437835071215559,
+      "beta_size": -0.05118336306987027,
+      "beta_value": 0.0615705134026446,
+      "r_squared": 0.007950989907455464
     }
   },
-  "current_weights": {},
+  "current_weights": {
+    "SPY": 0.949973941265652
+  },
   "nav_series": [
     {
       "date": "2026-05-08",
@@ -653,6 +655,10 @@
     {
       "date": "2026-12-28",
       "nav": 104119.18258721872
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 104064.94657126606
     }
   ],
   "daily_returns": [
@@ -1283,6 +1289,10 @@
     {
       "date": "2026-12-28",
       "ret": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "ret": -0.0005209032053937745
     }
   ],
   "recent_trades": [
@@ -1425,6 +1435,16 @@
       "slippage_bps": 5.490189576953315,
       "timestamp": "2026-12-04",
       "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "calendar",
+      "symbol": "SPY",
+      "side": "BUY",
+      "shares": 134.27001618895767,
+      "price": 736.6739519764233,
+      "slippage_bps": 5.486199824221809,
+      "timestamp": "2026-12-29",
+      "reason": "rebalance to target weight 0.9500"
     }
   ]
 }
