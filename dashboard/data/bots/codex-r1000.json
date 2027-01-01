@@ -1,31 +1,31 @@
 {
   "bot_id": "codex-r1000",
   "metrics": {
-    "total_return": -0.03664275040123732,
-    "annualized_return": -0.03865660811920857,
-    "sharpe": -0.19979241639792236,
-    "sharpe_ci_lo": -2.2877090748095226,
-    "sharpe_ci_hi": 1.9583506534301902,
-    "volatility": 0.1973074017467193,
+    "total_return": -0.04389754556620695,
+    "annualized_return": -0.04969099351071038,
+    "sharpe": -0.2588184015546846,
+    "sharpe_ci_lo": -2.1726846099537167,
+    "sharpe_ci_hi": 2.0116647789716433,
+    "volatility": 0.196906105103863,
     "max_drawdown": -0.1746508428524254,
-    "days": 161,
-    "alpha_t_stat_vs_spy": -0.11149377870633576,
-    "alpha_t_stat_vs_qqq": -0.14151641592209238,
+    "days": 162,
+    "alpha_t_stat_vs_spy": -0.310846364658283,
+    "alpha_t_stat_vs_qqq": -0.30110118269244057,
     "significance_weight": 0.0,
     "factor_loadings": {
-      "alpha_per_day": -3.585356654363446e-07,
-      "beta_mkt": -0.18209184931218234,
-      "beta_size": 0.08347922966922074,
-      "beta_value": -0.13408152048657257,
-      "r_squared": 0.008128845773349713
+      "alpha_per_day": -8.562145030167849e-05,
+      "beta_mkt": 0.09082388883094038,
+      "beta_size": -0.10505285919955218,
+      "beta_value": -0.1418905066739759,
+      "r_squared": 0.03246546266609762
     }
   },
   "current_weights": {
-    "REGN": 0.2000910788463762,
-    "MCK": 0.23557949428487426,
-    "PSX": 0.17364880029233123,
-    "CACI": 0.1399845988089379,
-    "PAYC": 0.171005372040207
+    "REGN": 0.19321647657446203,
+    "MCK": 0.23473619492591796,
+    "PSX": 0.1750605786738804,
+    "PAYC": 0.17048401553413017,
+    "CTSH": 0.15226466570891634
   },
   "nav_series": [
     {
@@ -671,6 +671,10 @@
     {
       "date": "2026-12-30",
       "nav": 96271.29677617663
+    },
+    {
+      "date": "2026-12-31",
+      "nav": 95546.30245172633
     }
   ],
   "daily_returns": [
@@ -1313,39 +1317,13 @@
     {
       "date": "2026-12-30",
       "ret": -0.005136234175705856
+    },
+    {
+      "date": "2026-12-31",
+      "ret": -0.007530742274469038
     }
   ],
   "recent_trades": [
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "PAYC",
-      "side": "SELL",
-      "shares": 11.11377369761613,
-      "price": 244.17852880054076,
-      "slippage_bps": 11.514272502490844,
-      "timestamp": "2026-12-23",
-      "reason": "rebalance to target weight 0.1580"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "PSX",
-      "side": "SELL",
-      "shares": 74.26670009805234,
-      "price": 251.5493641275051,
-      "slippage_bps": 8.36631648898161,
-      "timestamp": "2026-12-23",
-      "reason": "rebalance to target weight 0.0000"
-    },
-    {
-      "bot_id": "codex-r1000",
-      "symbol": "REGN",
-      "side": "SELL",
-      "shares": 3.555152090720514,
-      "price": 1042.465316080389,
-      "slippage_bps": 8.383171052362222,
-      "timestamp": "2026-12-23",
-      "reason": "rebalance to target weight 0.1751"
-    },
     {
       "bot_id": "codex-r1000",
       "symbol": "RVTY",
@@ -1615,6 +1593,36 @@
       "slippage_bps": 8.522502931430392,
       "timestamp": "2026-12-30",
       "reason": "rebalance to target weight 0.1999"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "CACI",
+      "side": "SELL",
+      "shares": 18.646399864575134,
+      "price": 718.4941991992748,
+      "slippage_bps": 13.285328953214128,
+      "timestamp": "2026-12-31",
+      "reason": "rebalance to target weight 0.0000"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "CTSH",
+      "side": "BUY",
+      "shares": 236.32757436628634,
+      "price": 61.625268911121516,
+      "slippage_bps": 10.60226386850227,
+      "timestamp": "2026-12-31",
+      "reason": "rebalance to target weight 0.1524"
+    },
+    {
+      "bot_id": "codex-r1000",
+      "symbol": "REGN",
+      "side": "SELL",
+      "shares": 0.5728600977430481,
+      "price": 1025.8532083643256,
+      "slippage_bps": 8.539461407605078,
+      "timestamp": "2026-12-31",
+      "reason": "rebalance to target weight 0.1932"
     }
   ]
 }
